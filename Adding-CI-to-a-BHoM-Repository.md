@@ -25,7 +25,7 @@ There are some key terms to note for the use of this workflow.
    - `oMName` - Update this to be the name of your oM files, `null` if you do not have an oM in your toolkit
    - `engineName` - Update this to be the name of your engine files, `null` if you do not have an engine in your toolkit
    - `adapterName` - Update this to be the name of your adapter files, `null` if you do not have an adapter in your toolkit
-6. Copy the file `Test_Toolkit/CloneTest.ps1` into `Your_Toolkit/.ci/CloneTest.ps1` - do not make any changes to this file
+6. Ensure the file `CloneTest.ps1` exists in `Your_Toolkit/.ci/CloneTest.ps1` - but do not make any changes to this file
 7. Set up your `dependencies.txt` file by adding all of the repositories which your repository is dependant on to build, in the format of `Organisation/Repository`. For example, every toolkit should have `BHoM/BHoM` and `BHoM/BHoM_Engine` listed in their `dependencies.txt`
 8. Set up your `dependants.txt` file by adding all of the repositories which depend on your repository - this should not need to be used by most toolkits, but can be used to check downstream repositories when changes are made to yours
 9. Commit these changes against the issue raised and raise a PR on your toolkit
